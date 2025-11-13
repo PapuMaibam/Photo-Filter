@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Filter App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <h1>Photo Filter App</h1>
+
+  <div class="container">
+    <input type="file" accept="image/*" id="upload" />
+    <div id="imgBox">
+      <img id="photo" src="" alt="Preview">
+    </div>
+
+    <div class="controls">
+      <div class="control">
+        <label>Brightness</label>
+        <input type="range" id="brightness" min="0" max="200" value="100">
+      </div>
+      <div class="control">
+        <label>Contrast</label>
+        <input type="range" id="contrast" min="0" max="200" value="100">
+      </div>
+      <div class="control">
+        <label>Saturation</label>
+        <input type="range" id="saturate" min="0" max="200" value="100">
+      </div>
+      <div class="control">
+        <label>Grayscale</label>
+        <input type="range" id="grayscale" min="0" max="100" value="0">
+      </div>
+      <div class="control">
+        <label>Blur</label>
+        <input type="range" id="blur" min="0" max="10" value="0">
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="resetBtn">Reset</button>
+      <button id="downloadBtn">Download</button>
+    </div>
+  </div>  
+</body>
+</html>
